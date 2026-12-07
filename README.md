@@ -1,4 +1,4 @@
-# Wavio
+# Wavio v2.1.1
 
 A music player for Tamil and Indian film music, on your phone and your computer. Your library lives on your own devices: no account server, no ads.
 
