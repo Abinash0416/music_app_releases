@@ -1,4 +1,4 @@
-# Wavio v2.1.1
+# Wavio v2.2.0
 
 A music player for Tamil and Indian film music, on your phone and your computer. Your library lives on your own devices: no account server, no ads.
 
@@ -6,11 +6,11 @@ A music player for Tamil and Indian film music, on your phone and your computer.
 
 | Platform | Download | Notes |
 |:---:|:---:|---|
-| Android | [Wavio.apk](https://github.com/Abinash0416/music_app_releases/releases/download/v2.1.1/Wavio-android-2.1.1.apk) | Android 7.0 or newer. Allow "Install unknown apps" for your browser. |
-| Mac | [Wavio.dmg](https://github.com/Abinash0416/music_app_releases/releases/download/v2.1.1/Wavio-mac-2.1.1.dmg) | Apple Silicon. The first time, right-click Wavio and choose Open. |
-| Windows | [Wavio.exe](https://github.com/Abinash0416/music_app_releases/releases/download/v2.1.1/Wavio-windows-2.1.1.exe) | Windows 10 or 11. If SmartScreen warns, choose More info, then Run anyway. |
-| Linux | [Wavio.AppImage](https://github.com/Abinash0416/music_app_releases/releases/download/v2.1.1/Wavio-linux-2.1.1.AppImage)<br>[Wavio.deb](https://github.com/Abinash0416/music_app_releases/releases/download/v2.1.1/Wavio-linux-2.1.1.deb) | AppImage runs on most distros: `chmod +x` it, then open it. Use the .deb on Ubuntu, Debian or Mint. |
-| iOS | [Wavio.ipa](https://github.com/Abinash0416/music_app_releases/releases/download/v2.1.1/Wavio-ios-2.1.1.ipa) | Unsigned. Install with AltStore or Sideloadly. |
+| Android | [Wavio.apk](https://github.com/Abinash0416/music_app_releases/releases/download/v2.2.0/Wavio-android-2.2.0.apk) | Android 7.0 or newer. Allow "Install unknown apps" for your browser. |
+| Mac | [Wavio.dmg](https://github.com/Abinash0416/music_app_releases/releases/download/v2.2.0/Wavio-mac-2.2.0.dmg) | Apple Silicon. The first time, right-click Wavio and choose Open. |
+| Windows | [Wavio.exe](https://github.com/Abinash0416/music_app_releases/releases/download/v2.2.0/Wavio-windows-2.2.0.exe) | Windows 10 or 11. If SmartScreen warns, choose More info, then Run anyway. |
+| Linux | [Wavio.AppImage](https://github.com/Abinash0416/music_app_releases/releases/download/v2.2.0/Wavio-linux-2.2.0.AppImage)<br>[Wavio.deb](https://github.com/Abinash0416/music_app_releases/releases/download/v2.2.0/Wavio-linux-2.2.0.deb) | AppImage runs on most distros: `chmod +x` it, then open it. Use the .deb on Ubuntu, Debian or Mint. |
+| iOS | [Wavio.ipa](https://github.com/Abinash0416/music_app_releases/releases/download/v2.2.0/Wavio-ios-2.2.0.ipa) | Unsigned. Install with AltStore or Sideloadly. |
 
 These links always point to the newest build. Every version, with its changes, is on the [Releases](https://github.com/Abinash0416/music_app_releases/releases) page.
 
